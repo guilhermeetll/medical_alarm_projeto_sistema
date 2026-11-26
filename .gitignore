@@ -1,0 +1,42 @@
+# Ambientes Virtuais Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Flutter/Dart
+.dart_tool/
+build/
+.packages
+.pub-cache/
+.pub/
+
+# Variáveis de Ambiente
+.env
+.env.local
+.env.*.local
+
+# IDEs e Ferramentas
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Ferramentas de I.A (Gemini/Antigravity)
+.gemini/
+brain/
+*antigravity*
+*.system_generated/
+
+# Logs do Docker
+*.log
+docker-compose.override.yml

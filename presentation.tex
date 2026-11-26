@@ -1,0 +1,82 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\title{AlarmCare Pro: Princípios de Design e Conformidade Multiplataforma}
+\author{Equipe de Desenvolvimento do Sistema de Alarme Médico}
+\date{\today}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}
+\frametitle{Visão Geral do Projeto}
+\begin{itemize}
+\item AlarmCare Pro é um sistema de monitoramento médico para ambientes de cuidados críticos
+\item Fornece monitoramento em tempo real de ventiladores, bombas de infusão e sinais vitais do paciente
+\item Aplicativo multiplataforma (iOS, Android, Web) desenvolvido com Flutter
+\item Projetado com acessibilidade e usabilidade como preocupações principais em contextos médicos
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Conformidade com o Material Design}
+\begin{itemize}
+\item \textbf{Implementação de Componentes}: Utiliza componentes Material do Flutter de forma consistente em todo o aplicativo (AppBar, Cards, NavigationRail, SwitchListTile)
+\item \textbf{Sistema de Cores}: Implementa hierarquia de cores adequada com cores primárias, secundárias e de erro conforme especificado nas diretrizes do Material Design
+\item \textbf{Tipografia}: Adere à escala de tipos do Material com pesos e tamanhos de fonte apropriados para diferentes elementos de texto
+\item \textbf{Elevação}: Utiliza elevação de cartões para criar hierarquia visual e percepção de profundidade
+\item \textbf{Layout Responsivo}: Implementa layouts adaptáveis que respondem a diferentes tamanhos de tela (NavigationRail em telas maiores, layout empilhado em dispositivos móveis)
+\item \textbf{Movimento}: Inclui animações sutis para mudanças de estado e transições de navegação
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Conformidade com o Fluent Design System}
+\begin{itemize}
+\item \textbf{Implementação do Modo Claro}: O tema claro segue os princípios da paleta de cores clara do Fluent com proporções de contraste apropriadas
+\item \textbf{Efeitos inspirados no Acrylic}: Componentes de cartão usam tratamentos de fundo sutis que imitam os efeitos de profundidade do Fluent
+\item \textbf{Princípios de Movimento}: Implementa transições suaves entre estados que se alinham às diretrizes de movimento do Fluent
+\item \textbf{Layout Adaptável}: O design responsivo se adapta a diferentes tamanhos e orientações de tela conforme recomendado pelo Fluent
+\item \textbf{Acessibilidade}: A implementação do modo de alto contraste segue as diretrizes de acessibilidade do Fluent para ambientes médicos
+\item \textbf{Iconografia}: Utiliza ícones consistentes e claros que seguem os princípios de design do Fluent para aplicações médicas
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Conformidade com as Diretrizes de Interface Humana}
+\begin{itemize}
+\item \textbf{Padrões de Navegação}: Implementa padrões de navegação no estilo iOS quando apropriado, incluindo comportamento adequado de navegação para trás
+\item \textbf{Tipografia}: Utiliza a família de fontes San Francisco para builds iOS com escalonamento de tipo dinâmico apropriado
+\item \textbf{Áreas Seguras}: Respeita as áreas seguras do iOS para recortes e indicadores de home
+\item \textbf{Acessibilidade}: Suporte completo ao VoiceOver com rótulos de acessibilidade adequados para todos os elementos da interface
+\item \textbf{Feedback Háptico}: Implementa feedback háptico apropriado para ações críticas (reconhecimento de alarmes)
+\item \textbf{Padrões de Ícones}: Segue os princípios de design de ícones da Apple para aplicações médicas com símbolos claros e reconhecíveis
+\item \textbf{Modo Escuro}: Implementa o modo escuro no estilo iOS que segue as especificações do HIG da Apple
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Integração de Design Multiplataforma}
+\begin{itemize}
+\item \textbf{Linguagem de Design Unificada}: Cria uma experiência coesa em todas as plataformas respeitando as convenções específicas de cada plataforma
+\item \textbf{Sistema de Temas}: Implementa um sistema de temas robusto que se adapta tanto ao Material Design quanto aos idiomas de design específicos da plataforma
+\item \textbf{Abstração de Componentes}: Utiliza o sistema de widgets do Flutter para criar componentes conscientes da plataforma que seguem as diretrizes apropriadas
+\item \textbf{Acessibilidade em Primeiro Lugar}: Prioriza recursos de acessibilidade que atendem ou excedem os requisitos em todos os sistemas de design
+\item \textbf{Considerações de Contexto Médico}: Adapta os princípios de design ao ambiente médico crítico com hierarquia visual clara para alarmes
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Conclusão}
+\begin{itemize}
+\item O AlarmCare Pro integra com sucesso múltiplos sistemas de design mantendo uma experiência de usuário coesa
+\item O aplicativo demonstra como o software médico pode aderir aos princípios de design padrão da indústria
+\item A consistência multiplataforma é alcançada sem sacrificar as expectativas de usabilidade específicas da plataforma
+\item As decisões de design priorizam clareza, acessibilidade e segurança em ambientes médicos críticos
+\item A implementação serve como modelo para aplicações de saúde que exigem conformidade com múltiplos padrões de design
+\end{itemize}
+\end{frame}
+
+\end{document}
